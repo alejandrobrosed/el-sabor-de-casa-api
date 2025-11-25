@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("el-sabor-de-casa-api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de54b20b595ddf0b6bfefd2864d04071cf5c29f1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3df84e4a83a1db0961e96f8bb027a47bbc151ad6")]
 [assembly: System.Reflection.AssemblyProductAttribute("el-sabor-de-casa-api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("el-sabor-de-casa-api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
