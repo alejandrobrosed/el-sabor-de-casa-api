@@ -31,3 +31,4 @@ D:\Clases-Mañanas\el-sabor-de-casa-api\obj\Debug\net8.0\refint\el-sabor-de-casa
 D:\Clases-Mañanas\el-sabor-de-casa-api\obj\Debug\net8.0\el-sabor-de-casa-api.pdb
 D:\Clases-Mañanas\el-sabor-de-casa-api\obj\Debug\net8.0\el-sabor-de-casa-api.genruntimeconfig.cache
 D:\Clases-Mañanas\el-sabor-de-casa-api\obj\Debug\net8.0\ref\el-sabor-de-casa-api.dll
+D:\Clases-Mañanas\el-sabor-de-casa-api\obj\Debug\net8.0\el-sabor-de-casa-api.sourcelink.json
