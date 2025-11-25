@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\el-sabor-de-casa-api.props" />
+</Project>
